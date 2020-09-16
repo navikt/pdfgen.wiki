@@ -151,3 +151,19 @@ Sjekker om noen av objektene i en liste har et felt, og at det er satt.
 | `{#contains_field status "code"}yes{/eq}` |`[{"status": {"code": false}}]` |  |
 | `{#contains_field status "code"}yes{/eq}` |`[{"status": {"code": null}}]` |  |
 | `{#contains_field status "code"}yes{/eq}` |`[{"status": {"not_code": 200}}]` | |
+
+### is_defined
+
+Sjekker om et felt finnes.
+
+> Denne er ment å bruke som [block helper](https://handlebars-draft.knappi.org/guide/#block-helpers). Det vil si at
+> alt som er innenfor start- og slutt-tag blir vist dersom tilstanden i start-taggen blir evaluert som `#!js true`.
+
+| Eksempel | JSON-data | Resultat |
+| -------------- | --------- | -------- |
+| `{{#is_defined foo }} ✅ {/is_defined}}`|`{foo: false}` | ✅ |
+| `{{#is_defined foo }} ✅ {{#if foo }} 🙂 {{else}} 🙁 {{/if}}{{/is_defined}}`|`{foo: false}` | ✅ 🙁|
+| `{{#is_defined foo }} ✅ {{#if foo }} 🙂 {{else}} 🙁 {{/if}}{{/is_defined}}`|`{foo: true}` | ✅ 🙂|
+| `{{#is_defined foo }} ✅ {{#if foo }} 🙂 {{else}} 🙁 {{/if}}{{/is_defined}}`|`{bar: true}` ||
+
+ 
