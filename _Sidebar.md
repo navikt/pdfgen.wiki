@@ -14,3 +14,4 @@ Handlebars helpers-referanse
 * [formatComma](https://github.com/navikt/pdfgen/wiki/Handlebars-helpers-referanse#formatComma)
 * [any](https://github.com/navikt/pdfgen/wiki/Handlebars-helpers-referanse#any)
 * [contains_field](https://github.com/navikt/pdfgen/wiki/Handlebars-helpers-referanse#contains_field)
+* [is_defined](https://github.com/navikt/pdfgen/wiki/Handlebars-helpers-referanse#is_defined)
